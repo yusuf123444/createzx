@@ -1,0 +1,769 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+nav{
+width: 100%;
+height: 140px;
+padding-left: 200px;
+padding-top: 30px;
+}
+
+header{
+    background-color: rgb(237, 192, 200);
+    height: 140vh;
+    width: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgb(237, 192, 200) 0%,
+        rgb(237, 192, 200) 80%,
+        white 100%
+    );
+}
+
+
+.a{
+    color: black;
+    padding-left: 50px;
+}
+
+.diva{
+margin-left: 150px;
+width: 600px;
+height: 50px;
+justify-content: space-between;
+margin-top: -20px;
+}
+
+.consu{
+background-color: rgb(255, 98, 0);
+width: 200px;
+height: 50px;
+margin-left: 750px;
+border: none;
+border-radius: 5px;
+margin-top: -60px;
+justify-content: center;
+display: flex;
+align-items: center;
+}
+
+.p{
+    text-align: center;
+    padding-left: 250px;
+    color: white;
+    font-size: 17px;
+}
+
+.j{
+    margin-left: 100px;
+    padding-top: -100px;
+}
+
+.h2{
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+
+
+.g{
+    margin-top: -20px;
+}
+
+.dik{
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.eh{
+width: 600px;
+height: 700px;
+}
+
+.ff{
+    width: 100%;
+    height: 700px;
+}
+
+.stul{
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+gap: 20px;
+}
+
+.red{
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    border-radius: 100px;
+}
+
+.hf{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.hfoot{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 130px;
+    margin-top: -100px;
+}
+
+.hh{
+    width: 900px;
+    margin-left: 601px;
+    margin-top: -600px;
+}
+
+.gg{
+    margin-left: 200px;
+    width: 500px;
+}
+
+.aboutus{
+    width: 150px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid orangered;
+    border-radius: 10px;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.bhs{
+    color: orangered;
+}
+
+.bs{
+    color: white;
+}
+
+.Explore{
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: orangered;
+    background-color: orangered;
+    border-radius: 10px;
+    margin-left: 400px;
+    margin-top: -50px;
+}
+
+.v{
+height: 38dasw0vh;
+width: 100%;
+background-color: white;
+}
+
+.mn{
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.jj{
+    width: 400px;
+    height: 100vh;
+}
+
+.kk{
+    padding-top: 100px;
+}
+
+.why{
+    font-size: 40px;
+    padding-top: 10px;
+}
+
+.check{
+    padding-top: 50px;
+}
+
+.ll{
+    padding-left: 30px;
+    margin-top: -20px;
+    font-weight: 100;
+}
+
+.chec{
+    padding-top: 20px;
+}
+
+.l{
+    padding-left: 30px;
+    margin-top: -20px;
+    font-weight: 100;
+}
+
+.mmm{
+width: 160px;
+height: 45px;
+border-radius: 7px;
+background-color: orangered;
+margin-top: 70px;
+justify-content: center;
+align-items: center;
+display: flex;
+}
+
+.kkd{
+    color: white;
+}
+
+.ABC{
+width: 100%;
+height: 1600px;
+display: flex;
+flex-wrap: wrap;
+
+}
+
+.lll{
+    padding-left: 150px;
+}
+
+.GUGU{
+font-size: 40px;
+margin-top: 40px;
+margin-left: -130px;
+}
+
+.DOC{
+    width: 200px;
+    height: 50px;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 700px;
+    margin-top: 30px;
+}
+
+.mmmm{
+    color: orangered;
+}
+
+.DIVH{
+    width: 550px;
+    height: 215px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    margin-top: -200px;
+    margin-left: 150px;
+}
+
+.Um{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #03CEA4;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.HAMAM{
+    padding-left: 243px;
+    padding-top: 20px;
+    padding-right: 30px;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.doll{
+color: orangered;
+padding-top: 50px;
+font-weight: 700;
+font-size: 20px;
+padding-left: 250px;
+}
+
+.Ku{
+color: grey;
+padding-left: 300px;
+margin-top: -22px;
+}
+
+.Um1{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #5A87FC;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.Um2{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F89828;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.Um3{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #03CEA4;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.Um4{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #5A87FC;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.Um5{
+    width: 80px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #F52F6E;
+    margin-left: 243px;
+    margin-top: -185px;
+    color: white;
+    font-size: 11px; 
+    text-align: center;
+    padding-top: 4px;
+}
+
+.GH{
+font-size: 20px;
+font-weight: 700;
+text-align: center;
+margin-top: -200px;
+}
+
+.GAHH{
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.HAAA{
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    border: 3px solid rgb(203, 203, 203);
+    margin-top: 50px;
+    text-align: center;
+    padding-top: 8px;
+    color: rgb(203, 203, 203);
+}
+
+.YUY{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.HAAA:hover{
+    border: 3px solid orangered;
+    color: orangered;
+}
+
+.YY{
+padding-left: 160px;
+font-size: 40px;
+padding-top: 200px;
+}
+
+.AMIARA{
+padding-left: 160px;
+padding-top: 20px;
+padding-right: 900px;
+font-size: 15px;
+color: gray;
+}
+
+.JJJ{
+    margin-left: 750px;
+    margin-top: -300px;
+}
+
+.TYU{
+height: 400vh;
+width: 100%;
+}
+
+.AA{
+    background-color: rgb(245, 202, 209);
+    height: 100vh;
+    width: 100%;
+}
+
+.q{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    padding-top: 50px;
+}
+
+.I{
+    text-align: center;
+    font-size: 40px;
+
+}
+
+.BB{
+    width: 1000px;
+    height: 120px;
+    align-items: center;
+    border-radius: 3px;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 250px;
+}
+
+.BBB{
+    width: 1000px;
+    height: 120px;
+    align-items: center;
+    border-radius: 3px;
+    background-color: white;
+    margin-top: 70px;
+    margin-left: 250px;
+}
+
+.BBB:hover{
+    box-shadow: 0 15px 50px rgba(255, 69, 58, 0.65);
+    transition: 0.3s;
+}
+
+.BB:hover{
+    box-shadow: 0 15px 50px rgba(255, 69, 58, 0.65);
+    transition: 0.3s;
+}
+
+.ofive{
+    color: orangered;
+    font-size: 60px;
+    font-family: 500;
+    padding-left: 35px;
+    padding-top: 23px;
+}
+
+.dr{
+    padding-left: 120px;
+    margin-top: -70px;
+    font-family: 700;
+}
+
+.time{
+    color: grey;
+    padding-left: 120px;
+    padding-top: 15px;
+}
+
+.igg{
+    font-family: 700;
+    padding-left: 250px;
+    font-size: 17px;
+    margin-top: -55px;
+}
+
+.JJH{
+    color: grey;
+    padding-left: 250px;
+    padding-top: 17px;  
+    font-size: 15px; 
+}
+
+.jf{
+    width: 140px;
+    height: 40px;
+    border: 2px solid orangered;
+    border-radius: 5px;   
+    align-items: center;
+    display: flex;  
+    margin-left: 780px;
+    margin-top: -20px;
+}
+
+.HMM{
+    margin-left: 30px;
+    color: orangered;
+}
+
+.jf:hover{
+    background-color: orangered;
+}
+
+.jf:hover a{
+    color: white;
+}
+
+.TYUU{
+font-size: 30px;
+font-family: 700;
+padding-top: 70px;
+padding-left: 200px;
+}
+
+.GGG{
+    width: 170px;
+    height: 50px;
+    margin-left: 550px;
+    background-color: orangered;
+    border-radius: 5px;
+    margin-top: -40px;
+    align-items: center;
+    display: flex;
+}
+
+.TR{
+color: white;
+margin-left: 20px;
+}
+
+.tyui{
+    height: 80vh;
+    background-color: white;
+    width: 100%;
+    margin-top: -20px;
+}
+
+.HQW{
+    font-family: 700;
+    padding-left: 250px;
+    color: black;
+    padding-top: 100px;
+    font-size: 15px;
+}
+
+.EL{
+    padding-top: 20px;
+    font-size: 50px;
+    font-family: 700;
+    color: black;
+    padding-left: 250px;
+    padding-right: 800px;
+}
+
+.Ys{
+    color: rgb(188, 187, 187);
+    font-size: 15px;
+    padding-left: 250px;
+    padding-top: 75px;
+    padding-right: 870px;
+}
+
+.JHB{
+    margin-left: 250px;
+    margin-top: 50px;
+}
+
+.CET{
+    margin-left: 700px;
+    margin-top: -300px;
+}
+
+.YH{
+    background-color: #F4F5F6;
+    height: 180vh;
+    width: 100%;
+        background: linear-gradient(
+        to bottom,
+        white 0%,
+        #F4F5F6 25%,
+        #F4F5F6 60%,
+        #F4F5F6 100%
+    );
+}
+
+.III{
+    margin-left: 250px;
+    width: 1100px;
+    margin-top: 200px;
+}
+
+.sim{
+    height: 300px;
+    width: 900px;
+    background-color: white;
+    box-shadow: 6px 15px 15px rgb(129, 128, 128);
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+
+.HN{
+    margin-left: 100px;
+    margin-top: 60px;
+}
+
+.MKM{
+    padding-left: 150px;
+    margin-top: -27px;
+}
+
+.Abdu{
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+.IK{
+    font-weight: 700; 
+    padding-left: 250px;
+    margin-top: -60px;
+}
+
+.IJL{
+    padding-left: 250px;
+    margin-top: 10px;
+    color: grey;
+}
+
+.LASTDIV{
+    width: 100%;
+    height: 130vh;
+}
+
+.ASD{
+    font-weight: 700;
+    padding-left: 180px;
+    font-size: 15px;
+    padding-top: 100px;
+}
+
+.GARAMA{
+padding-left: 180px;
+font-size: 40px;
+font-weight: 700;
+padding-top: 15px;
+}
+
+.Ql{
+    width: 390px;
+    height: 600px;
+
+}
+
+.HAha{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center; 
+    margin-top: 70px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.XaL{
+color: grey;
+font-size: 15px;
+padding-top: 10px;
+}
+
+.IJN{
+    margin-top: 120px;
+}
+
+.IJNN{
+    margin-top: 130px;
+}
+
+.JHNB{
+    background-color: rgb(252, 190, 176);
+    width: 100%;
+    height: 91vh;
+}
+
+.qq{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    padding-top: 100px;
+}
+
+.temur{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 40px;
+    padding-left: 400px;
+    padding-right: 400px;
+}
+
+.HJq{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    margin-top: 15px;
+}
+
+input:focus {
+    outline: none;
+}
+
+.TY{
+    width: 300px;
+    height: 50px;
+    border: 1px solid grey;
+    border-radius: 7px;
+    padding-left: 10px;
+    margin-top: 100px;
+    margin-left: 480px;
+}
+
+.Sub{
+width: 150px;
+height: 60px;
+background-color: orangered;
+text-align: center;
+padding-top: 20px;
+color: white;
+font-size: 20px;
+border-radius: 10px;
+margin-left: 800px;
+margin-top: -55px;
+}
+
+.footer{
+    width: 100%;
+}
